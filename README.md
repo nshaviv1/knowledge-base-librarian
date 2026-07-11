@@ -6,8 +6,10 @@ Claude files it into a clean, cross-linked wiki.
 
 The format follows Google's [Open Knowledge Format (OKF)](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/)
 — a directory of markdown files with YAML frontmatter — so the knowledge base stays
-portable, human-readable, and consumable by any agent. Works great inside an
-[Obsidian](https://obsidian.md) vault (`[[wiki links]]`, Graph View, Properties).
+portable, human-readable, and consumable by any agent. It runs in **two modes** — a
+standalone [Obsidian](https://obsidian.md) vault (`[[wiki links]]`, Graph View,
+Properties), or the `docs/` folder of a **code repository** read on GitHub (standard
+Markdown links). See [Two modes](#two-modes) below.
 
 ## Demo
 
@@ -33,6 +35,21 @@ You drive it with a few simple commands:
 | **synthesize [topic]** | Reads across the wiki and writes a comparison article. |
 | **audit** / **lint** | Health-checks the wiki (broken links, drift, gaps) and reports to `output/`. |
 | _any question_ | Navigates the indexes and answers from the wiki. |
+
+## Two modes
+
+Same workflow, same OKF structure — only the link syntax and location change:
+
+| | Vault mode (default) | Repo mode |
+|---|---|---|
+| **Where** | standalone `raw/` → `wiki/` → `output/` | a code repo's `docs/` folder |
+| **Read in** | Obsidian | GitHub / any editor |
+| **Links** | `[[wiki links]]` | standard `[text](path.md)` |
+| **Entry point** | the vault | `README.md` / `CLAUDE.md` stay put |
+
+Repo mode is the one to point at an existing codebase's docs: it keeps links
+GitHub-safe (wikilinks render as broken text on GitHub) and leaves your `README.md`
+and `CLAUDE.md` as the front door.
 
 ## Install
 
@@ -96,7 +113,8 @@ wiki, citing the articles it used.
 
 - **Frontmatter (OKF):** every file starts with a required `type` (`article` /
   `synthesis` / `index`), plus `tags`, `source`, `updated`.
-- **Links:** `[[wiki links]]` connect concepts; every link must resolve.
+- **Links:** `[[wiki links]]` (vault mode) or standard `[text](path.md)` (repo mode)
+  connect concepts; every link must resolve.
 - **Names:** lowercase kebab-case for files and folders.
 - Every article carries a `## Key Takeaways` section; bullets over paragraphs.
 

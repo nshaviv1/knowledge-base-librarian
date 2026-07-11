@@ -30,7 +30,9 @@ You drive it with a few simple commands:
 
 ## Install
 
-Copy the skill folder into your Claude Code skills directory:
+Repo: **https://github.com/nshaviv1/knowledge-base-librarian**
+
+Clone the skill folder into your Claude Code skills directory:
 
 ```bash
 git clone https://github.com/nshaviv1/knowledge-base-librarian.git \

@@ -9,6 +9,12 @@ The format follows Google's [Open Knowledge Format (OKF)](https://cloud.google.c
 portable, human-readable, and consumable by any agent. Works great inside an
 [Obsidian](https://obsidian.md) vault (`[[wiki links]]`, Graph View, Properties).
 
+## Demo
+
+![Example session: compile a raw note, synthesize a topic, and audit the wiki](./demo.svg)
+
+<sub>Illustrative example of the documented workflow — not a live recording.</sub>
+
 ## What it does
 
 The vault has three zones:

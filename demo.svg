@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="404" viewBox="0 0 860 404" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">
+  <defs>
+    <style>
+      .fg { fill: #c9d1d9; }
+      .sh { fill: #7ee787; }
+      .you { fill: #58a6ff; font-weight: 700; }
+      .claude { fill: #d2a8ff; font-weight: 700; }
+      .path { fill: #a5d6ff; }
+      .muted { fill: #8b949e; }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="859" height="403" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="859" height="40" rx="10" fill="#161b22"/>
+  <rect x="0.5" y="30" width="859" height="11" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="430" y="25" text-anchor="middle" class="muted" font-size="13">knowledge-base-librarian — example session</text>
+
+  <!-- body -->
+  <g xml:space="preserve">
+    <text x="24" y="76"><tspan class="sh">$</tspan><tspan class="fg"> echo "…messy zettelkasten notes…" </tspan><tspan class="muted">&gt;</tspan><tspan class="path"> raw/zettelkasten.md</tspan></text>
+
+    <text x="24" y="124"><tspan class="you">You:    </tspan><tspan class="fg">compile</tspan></text>
+    <text x="24" y="148"><tspan class="claude">Claude: </tspan><tspan class="fg">Compiled </tspan><tspan class="path">raw/zettelkasten.md</tspan><tspan class="fg"> → </tspan><tspan class="path">wiki/note-taking/zettelkasten.md</tspan></text>
+    <text x="24" y="172"><tspan class="fg">        (new topic "note-taking"). Indexes + compile log updated.</tspan></text>
+
+    <text x="24" y="220"><tspan class="you">You:    </tspan><tspan class="fg">synthesize note-taking</tspan></text>
+    <text x="24" y="244"><tspan class="claude">Claude: </tspan><tspan class="fg">Wrote </tspan><tspan class="path">wiki/_syntheses/approaches-to-note-taking.md</tspan><tspan class="fg"> — a</tspan></text>
+    <text x="24" y="268"><tspan class="fg">        comparison of Zettelkasten, PARA and Cornell, linked to sources.</tspan></text>
+
+    <text x="24" y="316"><tspan class="you">You:    </tspan><tspan class="fg">audit</tspan></text>
+    <text x="24" y="340"><tspan class="claude">Claude: </tspan><tspan class="fg">Report → </tspan><tspan class="path">output/audit-2026-07-11.md</tspan><tspan class="fg"> — 1 broken link,</tspan></text>
+    <text x="24" y="364"><tspan class="fg">        2 orphan articles; everything else consistent.</tspan></text>
+  </g>
+</svg>

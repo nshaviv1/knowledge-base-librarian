@@ -42,6 +42,50 @@ git clone https://github.com/nshaviv1/knowledge-base-librarian.git \
 That's it — Claude Code discovers skills in `~/.claude/skills/` automatically. Ask it to
 "set up a knowledge base vault" and it will bootstrap the structure for you.
 
+## Usage example
+
+Say you're researching note-taking methods. Drop a rough note into the inbox — no
+formatting required:
+
+```markdown
+# raw/zettelkasten.md
+messy notes: zettelkasten = "slip-box". atomic notes, one idea each, densely
+linked by ID. invented by niklas luhmann. emergence over hierarchy — structure
+grows from links, not folders. downside: overhead, can over-link.
+```
+
+Then just talk to Claude in that folder:
+
+```
+You:     compile
+
+Claude:  Compiled raw/zettelkasten.md → wiki/note-taking/zettelkasten.md
+         (new topic "note-taking"). Updated the topic index, the master
+         index, and the compile log. 1 file processed.
+```
+
+Once you've compiled a few related notes, ask for a comparison:
+
+```
+You:     synthesize note-taking
+
+Claude:  Wrote wiki/_syntheses/approaches-to-note-taking.md — a table comparing
+         Zettelkasten, PARA, and the Cornell method across structure, overhead,
+         and best-fit use, linking back to each source article.
+```
+
+And to keep the base healthy:
+
+```
+You:     audit
+
+Claude:  Report saved to output/audit-2026-07-11.md — found 1 broken link and
+         2 orphan articles; everything else is consistent.
+```
+
+You can also just ask questions — Claude navigates the indexes and answers from the
+wiki, citing the articles it used.
+
 ## Conventions in brief
 
 - **Frontmatter (OKF):** every file starts with a required `type` (`article` /
